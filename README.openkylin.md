@@ -45,3 +45,14 @@ sudo apt install ./linglong-box_*.deb \
 
 APT 负责替换旧包，不使用 `--force-overwrite`，不删除玲珑应用仓库或用户数据。
 镜像标签及 APT 仓库会更新，构建信息和具体验证范围随预发布产物提供。
+
+## 2026-11-16 验证记录
+
+- 构建提交 `7bc186d`，之后只修改说明；openKylin 3.0 x86_64 Docker 中标准 Debian 构建完成。
+- 548 项测试全部通过；变更通过本仓库的 `pre-commit` 检查。
+- Lintian 无错误，保留 `ll-box` 缺少手册页的警告。
+- 全新安装、替换旧 `linyaps-box 2.3.5-1ok3`，以及与主程序从官方 1.14 包升级的组合检查通过。
+- 配套主程序在 openKylin 3.0 SP1 KVM 中撤销旧缓存绑定挂载后，使用本包与 FUSE 成功运行示例应用和 QQ。
+
+完整验证范围、UKUI 升级会话刷新要求与主程序已知限制见
+[配套说明](https://github.com/guanzi008/linyaps-openkylin3/blob/openkylin/3.0/README.openkylin.md)。
