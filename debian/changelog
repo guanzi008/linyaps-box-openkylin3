@@ -1,3 +1,11 @@
+linglong-box (2.4.0~git20261116.fe25408-0ok3.1) huanghe; urgency=medium
+
+  * Package OpenAtom-Linyaps master with the official Debian rules.
+  * Keep upstream OCI behavior; omit the UOS-only elfverify credential patch.
+  * Declare replacement of the previous local linyaps-box package.
+
+ -- guanzi008 <245205080@qq.com>  Mon, 16 Nov 2026 19:00:00 +0800
+
 linglong-box (2.3.0-1) unstable; urgency=medium
 
   * release 2.3.0-1.

@@ -2,3 +2,12 @@
 /CMakeUserPresets.json
 .vscode/
 .cache/
+
+/obj-*/
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/linglong-box/
+/debian/linglong-box.substvars
+/debian/linglong-box.debhelper.log
+/artifacts/openkylin/

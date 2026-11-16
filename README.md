@@ -1,3 +1,5 @@
+> openKylin 3.0 adaptation: see [build and migration notes](README.openkylin.md).
+
 # linyaps-box
 
 [![CodeQL](https://github.com/OpenAtom-Linyaps/linyaps-box/actions/workflows/codeql.yml/badge.svg?branch=master)](https://github.com/OpenAtom-Linyaps/linyaps-box/actions/workflows/codeql.yml)
